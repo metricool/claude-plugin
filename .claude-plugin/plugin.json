@@ -1,0 +1,15 @@
+{
+  "name": "metricool",
+  "displayName": "Metricool Social Media Management",
+  "version": "2.1.0",
+  "description": "Guided skills for Metricool in Claude: schedule a first post, read how your social accounts did in the last 30 days, and find the best times to post on each network. They work through the Metricool connector and your Metricool sign-in.",
+  "author": {
+    "name": "Metricool Software S.L."
+  },
+  "homepage": "https://metricool.com/",
+  "icon": "assets/icon.png",
+  "documentationUrl": "https://metricool.com/metricool-mcp-claude/",
+  "supportUrl": "https://help.metricool.com/",
+  "privacyPolicyUrl": "https://metricool.com/privacy-policy/",
+  "termsOfServiceUrl": "https://metricool.com/legal-terms/"
+}
